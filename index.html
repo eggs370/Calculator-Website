@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div id="main-container">
+    <div id="calculator">
+        <input id="display" readonly>
+            <div id="keys">
+                <button onclick="appendToDisplay('+')" class="operator">+</button> 
+                <button onclick="appendToDisplay('7')">7</button> 
+                <button onclick="appendToDisplay('8')">8</button> 
+                <button onclick="appendToDisplay('9')">9</button> 
+                <button onclick="appendToDisplay('-')" class="operator">-</button> 
+                <button onclick="appendToDisplay('4')">4</button> 
+                <button onclick="appendToDisplay('5')">5</button> 
+                <button onclick="appendToDisplay('6')">6</button> 
+                <button onclick="appendToDisplay('*')" class="operator">*</button> 
+                <button onclick="appendToDisplay('1')">1</button> 
+                <button onclick="appendToDisplay('2')">2</button> 
+                <button onclick="appendToDisplay('3')">3</button> 
+                <button onclick="appendToDisplay('/')" class="operator">/</button> 
+                <button onclick="appendToDisplay('0')">0</button> 
+                <button onclick="appendToDisplay('.')">.</button> 
+                <button onclick="calculate()">=</button>
+                <button onclick="clearDisplay()" class="operator">C</button>
+
+            </div>
+    </div>
+
+    <div id="History">
+        <button id="history-0" onclick="retrieveHistory(0)" class="retrieve" style="display: none;"></button>
+        <button id="history-1" onclick="retrieveHistory(1)" class="retrieve" style="display: none;"></button>
+        <button id="history-2" onclick="retrieveHistory(2)" class="retrieve" style="display: none;"></button>
+        <button id="history-3" onclick="retrieveHistory(3)" class="retrieve" style="display: none;"></button>
+        <button id="history-4" onclick="retrieveHistory(4)" class="retrieve" style="display: none;"></button>
+        <button id="history-5" onclick="retrieveHistory(5)" class="retrieve" style="display: none;"></button>
+        <button id="history-6" onclick="retrieveHistory(6)" class="retrieve" style="display: none;"></button>
+        <button id="history-7" onclick="retrieveHistory(7)" class="retrieve" style="display: none;"></button>
+        <button id="history-8" onclick="retrieveHistory(8)" class="retrieve" style="display: none;"></button>
+        <button id="history-9" onclick="retrieveHistory(9)" class="retrieve" style="display: none;"></button>
+        <button id="history-10" onclick="retrieveHistory(8)" class="retrieve" style="display: none;"></button>
+        <button id="history-11" onclick="retrieveHistory(11)" class="retrieve" style="display: none;"></button>
+        <button id="history-12" onclick="retrieveHistory(12)" class="retrieve" style="display: none;"></button>
+        <button id="history-13" onclick="retrieveHistory(13)" class="retrieve" style="display: none;"></button>
+        <button id="history-14" onclick="retrieveHistory(14)" class="retrieve" style="display: none;"></button>
+    </div>
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>
